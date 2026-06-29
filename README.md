@@ -18,6 +18,7 @@ It does not require Codex.
 - Python 3.10+
 - `pandas`
 - `openpyxl`
+- `requests`
 
 Install:
 
